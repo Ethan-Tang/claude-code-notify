@@ -22,17 +22,17 @@
 在终端里粘贴运行：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-code-notify/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Ethan-Tang/claude-code-notify/main/install.sh | bash
 ```
 
-> 把 `YOUR_USERNAME` 换成你的 GitHub 用户名。
+> 把 `Ethan-Tang` 换成你的 GitHub 用户名。
 
 ## 手动安装
 
 ```bash
 # 1. 下载脚本
 mkdir -p ~/.claude/scripts
-curl -o ~/.claude/scripts/notify.sh https://raw.githubusercontent.com/YOUR_USERNAME/claude-code-notify/main/notify.sh
+curl -o ~/.claude/scripts/notify.sh https://raw.githubusercontent.com/Ethan-Tang/claude-code-notify/main/notify.sh
 chmod +x ~/.claude/scripts/notify.sh
 
 # 2. 配置 hooks（加到 ~/.claude/settings.json 的 "hooks" 字段）
